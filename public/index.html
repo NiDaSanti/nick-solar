@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Energy, Explained Clearly</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="container">
+    <div class="hero">
+      <p class="eyebrow">Los Angeles solar guidance</p>
+      <h1>Energy, Explained Clearly.</h1>
+      <p class="sub">Official Sunrun representative.</p>
+      <p class="sub">
+        Control, clarity, and peace of mind with a simple plan.
+      </p>
+
+      <div class="buttons">
+        <a class="btn" href="https://sunrun.my.salesforce-sites.com/purl/?srep=/nicksantiago" target="_blank">
+          View Official Sunrun Page
+        </a>
+
+        <button class="btn outline" id="call-btn" type="button" data-phone="919-931-4345">
+          Call/Text: 919-931-4345
+        </button>
+
+        <a class="btn outline" href="sms:919-931-4345">
+          Text Nick
+        </a>
+      </div>
+
+      <div class="hero-cta">
+        <span class="cta-title">Free 15‑minute solar consult</span>
+        <span class="cta-note">Text or call and I’ll map out your control options.</span>
+      </div>
+    </div>
+
+    <div class="section icon-row">
+      <div class="icon-card">More control at home</div>
+      <div class="icon-card">No-pressure advice</div>
+      <div class="icon-card">Peace of mind</div>
+    </div>
+
+    <div class="section">
+      <h2>California power problem</h2>
+      <ul class="bullets">
+        <li>Electric rates keep rising, so the same usage costs more each year.</li>
+        <li>Peak‑hour pricing makes evenings the most expensive time to use power.</li>
+        <li>Heat waves can trigger strain on the grid and surprise bill spikes.</li>
+      </ul>
+    </div>
+
+    <div class="section">
+      <h2>Why go solar</h2>
+      <ul class="bullets">
+        <li>Clear plan for control with no surprises.</li>
+        <li>Options for ownership, prepaid, or PPA.</li>
+        <li>Local guidance from start to install.</li>
+      </ul>
+      <div class="badges">
+        <span class="badge">Marine Veteran</span>
+        <span class="badge">Transparent proposals</span>
+        <span class="badge">Responsive support</span>
+      </div>
+      <p class="note">Typically responds within 24 hours.</p>
+    </div>
+
+    <!-- <div class="section quote">
+      “Straight answers and a simple process.”<br />
+      <span>— Recent homeowner</span>
+    </div> -->
+
+    <div class="section">
+      <h2>FAQ</h2>
+      <details>
+        <summary>How many homes qualify?</summary>
+        <p>1 / 3 of the homes qualify. Home must be a good fit for no money down.</p>
+      </details>
+      <details>
+        <summary>How long does installation take?</summary>
+        <p>Usually a few weeks to several months.</p>
+      </details>
+      <details>
+        <summary>Is there a free consultation?</summary>
+        <p>Yes—quick, no-obligation review of your bill and roof.</p>
+      </details>
+    </div>
+
+    <div class="section">
+      <h2>Service area</h2>
+      <p class="note">Serving Los Angeles and nearby areas.</p>
+    </div>
+
+    <div class="footer">
+      Nick Santiago<br/>
+      Energy Consultant | Marine Veteran
+    </div>
+  </div>
+
+  <script>
+    const callBtn = document.getElementById("call-btn");
+    if (callBtn) {
+      const phone = callBtn.dataset.phone || "";
+      callBtn.addEventListener("click", async () => {
+        if (!phone) {
+          callBtn.textContent = "Add a phone number";
+          return;
+        }
+
+        try {
+          await navigator.clipboard.writeText(phone);
+          callBtn.textContent = "Number copied";
+          setTimeout(() => {
+            callBtn.textContent = `Call/Text: ${phone}`;
+          }, 2000);
+        } catch (error) {
+          callBtn.textContent = phone;
+        }
+      });
+    }
+  </script>
+</body>
+</html>
